@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Trip Register</title>
+    </head>
+
+    <body>
+        <h1 style="color: #006f7e; text-align: center;"><b>Register for the trip</b></h1>
+
+        <img src="../public/register.jpg" style="display: block; margin-left: auto; margin-right: auto; max-width: 100%;" />
+
+        <h2 style="text-align: center;">Register A Trip to Shenzhen</h2>
+
+        <form action="submit.html">
+            <label for="full_name">Full Name: <span style="color: #ff0000;">*</span></label>
+            <input type="text" id="full_name" name="full_name" required>
+            &nbsp; &nbsp;
+
+            <label for="phone_no">Phone Number: <span style="color: #ff0000;">*</span></label>
+            <input type="tel" id="phone_no" name="phone_no" required>
+            &nbsp; &nbsp;
+
+            <label for="email">Email: <span style="color: #ff0000;">*</span></label>
+            <input type="email" id="email" name="email">
+
+            <label for="gender">Gender: <span style="color: #ff0000;">*</span></label>
+            <input type="radio" id="male" name="gender" required/>
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" />
+            <label for="female">Female</label>
+            <input type="radio" id="na" name="gender" />
+            <label for="na">Private</label>
+            &nbsp; &nbsp;
+            
+            <label for="bday">Birthday: <span style="color: #ff0000;">*</span></label>
+            <input type="date" id="bday" name="bday" max="2008-02-01" required/>
+            &nbsp; &nbsp;
+
+            <label for="cn_fluency">Chinese fluency: <span style="color: #ff0000;">*</span></label>
+            <select id="cn_fluency" name="cn_fluency" required>
+                <option value="0">No experience</option>
+                <option value="1">Elementary</option>
+                <option value="2">Limited</option>
+                <option value="3">Proficient</option>
+                <option value="4">Native/Bilingual</option>
+            </select>
+            <br/><br/>
+
+            <label for="other">Other requirements: </label>
+            <textarea id="other" name="other" rows="5" cols="30"></textarea>
+
+            <input type="submit" value="Submit">
+        </form>
+
+        <p><a href="../home.html">Return Home</a></p>
+    </body>
+</html>
